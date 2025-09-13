@@ -1,0 +1,49 @@
+{
+  "name": "bunjs-env",
+  "version": "1.0.0",
+  "description": "Cross-platform environment variable setter for Bun.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "bunjs-env": "./bin/bunjs-env.js"
+  },
+  "files": [
+    "dist/**/*",
+    "bin/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun run build:clean && bun run build:tsc",
+    "build:clean": "rm -rf dist",
+    "build:tsc": "tsc --build",
+    "dev": "bun run src/index.ts",
+    "test": "bun test",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "bun",
+    "environment",
+    "cross-platform",
+    "cli",
+    "cross-env",
+    "env-vars",
+    "bunjs",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "author": "Sonu Sharma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iams0nus/bunjs-env"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "@types/bun": "^1.2.20"
+  }
+}
